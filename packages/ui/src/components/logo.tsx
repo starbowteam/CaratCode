@@ -3,7 +3,7 @@ import { type ComponentProps } from "solid-js"
 export const Mark = (props: { class?: string }) => {
   return (
     <svg
-      data-component="logo-mark"
+      data-component="caratcode-logo-mark"
       classList={{ [props.class ?? ""]: !!props.class }}
       viewBox="0 0 16 20"
       fill="none"

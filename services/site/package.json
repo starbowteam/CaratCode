@@ -1,6 +1,6 @@
 {
   "$schema": "https://json.schemastore.org/package.json",
-  "name": "@opencode/site",
+  "name": "@caratcode/site",
   "private": true,
   "type": "module",
   "license": "MIT",

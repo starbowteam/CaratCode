@@ -4,10 +4,10 @@
   "version": "2.4.5",
   "type": "module",
   "license": "MIT",
-  "homepage": "https://opencode.ai",
+  "homepage": "https://caratcode.dev",
   "author": {
-    "name": "OpenCode",
-    "email": "hello@opencode.ai"
+    "name": "CaratCode",
+    "email": "hello@caratcode.dev"
   },
   "scripts": {
     "typecheck": "bun check --no-script -b",

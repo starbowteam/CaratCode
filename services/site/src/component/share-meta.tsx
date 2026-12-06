@@ -35,7 +35,7 @@ export function shareTags(props: {
   const video = props.image.video && `${config.baseUrl}${props.image.video}`
   return [
     { property: "og:type", content: "website" },
-    { property: "og:site_name", content: "OpenCode" },
+    { property: "og:site_name", content: "CaratCode" },
     { property: "og:locale", content: OG_LOCALE[props.englishOnly ? "en" : props.locale] },
     { property: "og:title", content: props.title },
     { property: "og:description", content: props.description },
@@ -55,7 +55,7 @@ export function shareTags(props: {
         ]
       : []),
     { name: "twitter:card", content: "summary_large_image" },
-    { name: "twitter:site", content: `@${new URL(config.social.twitter).pathname.slice(1)}` },
+    { name: "twitter:site", content: "@starbowteam" },
     { name: "twitter:title", content: props.title },
     { name: "twitter:description", content: props.description },
     { name: "twitter:image", content: `${config.baseUrl}${image.src}` },

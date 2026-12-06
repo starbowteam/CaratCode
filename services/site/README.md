@@ -1,27 +1,16 @@
-# SolidStart
+# CaratCode landing site
 
-Everything you need to build a Solid project, powered by [`solid-start`](https://start.solidjs.com);
+This directory contains CaratCode's website, built on the existing SolidStart site architecture.
 
-## Creating a project
+## Development
 
-```bash
-# create a new project in the current directory
-npm init solid@latest
-
-# create a new project in my-app
-npm init solid@latest my-app
-```
-
-## Developing
-
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
+Install the monorepo dependencies from the repository root with `bun install`, then start the site from this directory:
 
 ```bash
-npm run dev
-
-# or start the server and open the app in a new browser tab
-npm run dev -- --open
+bun run dev
 ```
+
+Build and type-check the site with `bun run build` and `bun run typecheck`.
 
 ### GitHub API
 

@@ -48,7 +48,7 @@ function AppMeta() {
   const notFound = () => matches().some((match) => match.route.pattern.includes("404"))
   return (
     <>
-      <Title>opencode</Title>
+      <Title>CaratCode</Title>
       <LiveMeta name="viewport" content={viewportContent()} />
       {/* Defaults, skipped on pages that set their own: the server renders both tags, which would compete. */}
       <Show when={!ownDescription(strip(location.pathname))}>
